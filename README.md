@@ -64,3 +64,7 @@ See the official docs: <https://code.claude.com/docs/en/memory>. Note that the
 structured frontmatter (`metadata.type`, etc.) this skill reads is a convention some
 setups layer on top of the base `MEMORY.md` feature; the skill degrades gracefully
 for plain, frontmatter-less memory files.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

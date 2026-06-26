@@ -1,0 +1,10 @@
+# generated output — never commit a rendered register
+*.html
+
+# local, machine-specific overrides
+*.local.*
+
+# python / os cruft
+__pycache__/
+*.pyc
+.DS_Store
